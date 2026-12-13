@@ -22,7 +22,7 @@ Design rule: keep everything below dynamic (badges / live APIs) so it never goes
 
   <br />
 
-  [![Wakatime](https://wakatime.com/badge/user/YOUR_WAKATIME_USER_ID.svg?style=for-the-badge)](https://wakatime.com/@frostfish22)
+  [![Wakatime](https://wakatime.com/badge/user/waka_ed6c8edb-cfa2-462d-9e78-751e2db09756.svg?style=for-the-badge)](https://wakatime.com/@frostfish22)
 
   <br />
 
@@ -72,8 +72,6 @@ Design rule: keep everything below dynamic (badges / live APIs) so it never goes
 
 ## 📈 Contribution Graph
 
-贡献度热力图由接口实时生成，无需手动同步：
-
 <div align="center">
 
 [![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=frostfish22&theme=react-dark&hide_border=true&bg_color=0D1117&color=e96443&line=904e95&point=ffffff)](https://github.com/ashutosh00710/github-readme-activity-graph)
@@ -81,8 +79,6 @@ Design rule: keep everything below dynamic (badges / live APIs) so it never goes
 </div>
 
 ## 🌍 Visitor Map
-
-看看谁从这里路过 👇 访客分布由接口实时统计：
 
 <div align="center">
 
