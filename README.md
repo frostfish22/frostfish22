@@ -22,7 +22,7 @@ Design rule: keep everything below dynamic (badges / live APIs) so it never goes
 
   <br />
 
-  [![Wakatime](https://wakatime.com/badge/user/waka_ed6c8edb-cfa2-462d-9e78-751e2db09756.svg?style=for-the-badge)](https://wakatime.com/@frostfish22)
+  [![Wakatime](https://wakatime.com/badge/user/frostfish22.svg?style=for-the-badge)](https://wakatime.com/@frostfish22)
 
   <br />
 
